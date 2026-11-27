@@ -227,7 +227,7 @@ ninja.data = [{
         title: 'GitHub',
         section: 'Socials',
         handler: () => {
-          window.open("https://github.com/meniolade20593", "_blank");
+          window.open("https://github.com/MichaelEnny", "_blank");
         },
       },{
         id: 'social-linkedin',
